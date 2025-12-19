@@ -55,6 +55,7 @@ VkResult queue_present_hook(VkQueue queue, const VkPresentInfoKHR* present_info)
     ImGui::CreateContext();
     ImGui_ImplSDL3_InitForVulkan(sdl_window);
     ImGui::GetIO().Fonts->AddFontDefault();
+	return queue_present_original(queue, present_info);
   }
 
   // https://github.com/bruhmoment21/UniversalHookX/blob/main/UniversalHookX/src/hooks/backend/vulkan/hook_vulkan.cpp#L418
